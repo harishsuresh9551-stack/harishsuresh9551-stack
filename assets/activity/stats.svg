@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 263" role="img" aria-labelledby="title description">
+  <title id="title">GitHub statistics</title>
+  <desc id="description">Public repositories: 9. Stars on public repositories: 0. Contributions: 49. Active days: 11. Activity period Dec 21, 2025 – Dec 21, 2026.</desc>
+  <defs>
+    <linearGradient id="ground" x2="1" y2="1"><stop stop-color="#281321"/><stop offset="1" stop-color="#100a10"/></linearGradient>
+    <linearGradient id="rule"><stop stop-color="#4c2837"/><stop offset=".5" stop-color="#b37f51"/><stop offset="1" stop-color="#4c2837"/></linearGradient>
+    <linearGradient id="metal" x2="0" y2="1"><stop stop-color="#fff0c4"/><stop offset="1" stop-color="#c59459"/></linearGradient>
+  </defs>
+  <rect x="1" y="1" width="898" height="261" rx="16" fill="url(#ground)" stroke="url(#rule)"/>
+  <g font-family="Arial, sans-serif" fill="#ecca92">
+    <g transform="translate(23 21)">
+      <rect width="421" height="91" rx="10" fill="#140e15" stroke="#684038"/>
+      <path d="M18 65h64" stroke="#9f613f"/>
+      <text x="20" y="61" font-size="46" font-weight="700" fill="url(#metal)">9</text>
+      <text x="20" y="83" font-size="22" fill="#d0aa8c">Public repositories</text>
+      <path d="m391 19 6-6 6 6-6 6Z" fill="#c39462"/>
+    </g>
+    <g transform="translate(456 21)">
+      <rect width="421" height="91" rx="10" fill="#140e15" stroke="#684038"/>
+      <path d="M18 65h64" stroke="#9f613f"/>
+      <text x="20" y="61" font-size="46" font-weight="700" fill="url(#metal)">0</text>
+      <text x="20" y="83" font-size="22" fill="#d0aa8c">Stars on public repositories</text>
+      <path d="m391 19 6-6 6 6-6 6Z" fill="#c39462"/>
+    </g>
+    <g transform="translate(23 122)">
+      <rect width="421" height="91" rx="10" fill="#140e15" stroke="#684038"/>
+      <path d="M18 65h64" stroke="#9f613f"/>
+      <text x="20" y="61" font-size="46" font-weight="700" fill="url(#metal)">49</text>
+      <text x="20" y="83" font-size="22" fill="#d0aa8c">Contributions</text>
+      <path d="m391 19 6-6 6 6-6 6Z" fill="#c39462"/>
+    </g>
+    <g transform="translate(456 122)">
+      <rect width="421" height="91" rx="10" fill="#140e15" stroke="#684038"/>
+      <path d="M18 65h64" stroke="#9f613f"/>
+      <text x="20" y="61" font-size="46" font-weight="700" fill="url(#metal)">11</text>
+      <text x="20" y="83" font-size="22" fill="#d0aa8c">Active days</text>
+      <path d="m391 19 6-6 6 6-6 6Z" fill="#c39462"/>
+    </g>
+    <text x="450" y="242" text-anchor="middle" font-size="20" fill="#d0aa8c">Contribution period · Dec 21, 2025 – Dec 21, 2026</text>
+  </g>
+</svg>

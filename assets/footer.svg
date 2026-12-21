@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 74" aria-hidden="true">
+  <defs>
+    <linearGradient id="ground"><stop stop-color="#100b11"/><stop offset=".5" stop-color="#381222"/><stop offset="1" stop-color="#100b11"/></linearGradient>
+    <linearGradient id="gold"><stop stop-color="#674637"/><stop offset=".5" stop-color="#f1d194"/><stop offset="1" stop-color="#674637"/></linearGradient>
+    <style>@media (prefers-reduced-motion: reduce) { .motion { display: none; } }</style>
+  </defs>
+  <rect x="1" y="1" width="898" height="72" rx="15" fill="url(#ground)" stroke="url(#gold)"/>
+  <g fill="none" stroke="url(#gold)">
+    <path d="M26 37h362l28-19h68l28 19h362M26 44h351m146 0h351" opacity=".69"/>
+    <path d="m428 37 22-16 22 16-22 16Zm8 0 14-10 14 10-14 10Z"/>
+  </g>
+  <path d="m450 32 7 5-7 5-7-5Z" fill="#e2b87a"/>
+  <g class="motion" fill="#fff2cd">
+    <circle cy="37" r="2"><animate attributeName="cx" values="26;388;388" keyTimes="0;.72;1" dur="6.8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.12;.54;.72;1" dur="6.8s" repeatCount="indefinite"/></circle>
+    <circle cy="37" r="2"><animate attributeName="cx" values="874;512;512" keyTimes="0;.72;1" dur="6.8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.12;.54;.72;1" dur="6.8s" repeatCount="indefinite"/></circle>
+  </g>
+</svg>

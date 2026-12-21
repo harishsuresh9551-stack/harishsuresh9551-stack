@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 242" role="img" aria-labelledby="title">
+  <title id="title">Unity, C#, ARCore, JavaScript, TypeScript, React, MediaPipe, and SOLIDWORKS</title>
+  <defs>
+    <linearGradient id="panel" x2="1" y2="1"><stop stop-color="#27121c"/><stop offset="1" stop-color="#100c11"/></linearGradient>
+    <linearGradient id="gold" x2="0" y2="1"><stop stop-color="#f7ddb0"/><stop offset="1" stop-color="#bc8951"/></linearGradient>
+    <g id="tile"><rect width="204" height="96" rx="12" fill="url(#panel)" stroke="#633c38"/><path d="M14 16v-3h17m159 67v3h-17" fill="none" stroke="#ae7e55" stroke-opacity=".64"/></g>
+  </defs>
+  <rect x="1" y="1" width="898" height="240" rx="17" fill="#100a10" stroke="#724a42"/>
+  <g font-family="Arial, sans-serif" fill="#f4deba" text-anchor="middle" font-size="24" font-weight="600">
+    <g transform="translate(18 18)"><use href="#tile"/><path d="m102 16 18 10v20l-18 10-18-10V26Zm-18 10 18 10 18-10m-18 10v20m-18-10 18-10 18 10" fill="none" stroke="url(#gold)" stroke-width="2.4" stroke-linejoin="round"/><text x="102" y="81">Unity</text></g>
+    <g transform="translate(238 18)"><use href="#tile"/><path d="m102 15 20 11v20l-20 11-20-11V26Z" fill="none" stroke="url(#gold)" stroke-width="2"/><text x="102" y="43" font-family="monospace" font-size="21" fill="#f2cd8f">C#</text><text x="102" y="81">C#</text></g>
+    <g transform="translate(458 18)"><use href="#tile"/><g fill="none" stroke="url(#gold)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M84 28V17h11m14 0h11v11m0 14v11h-11m-14 0H84V42m-4 4 22-10 22 10-22 10Z"/><path d="m102 24 6 6-6 6-6-6Z"/></g><text x="102" y="81">ARCore</text></g>
+    <g transform="translate(678 18)"><use href="#tile"/><rect x="83" y="17" width="38" height="38" rx="6" fill="#e1b57b"/><text x="103" y="44" font-family="monospace" font-size="21" fill="#27131c">JS</text><text x="102" y="81">JavaScript</text></g>
+    <g transform="translate(18 128)"><use href="#tile"/><rect x="83" y="17" width="38" height="38" rx="6" fill="none" stroke="url(#gold)" stroke-width="2.4"/><text x="102" y="44" font-family="monospace" font-size="21" fill="#f2cd8f">TS</text><text x="102" y="81">TypeScript</text></g>
+    <g transform="translate(238 128)"><use href="#tile"/><g fill="none" stroke="url(#gold)" stroke-width="1.9"><ellipse cx="102" cy="36" rx="22" ry="8"/><ellipse cx="102" cy="36" rx="22" ry="8" transform="rotate(60 102 36)"/><ellipse cx="102" cy="36" rx="22" ry="8" transform="rotate(-60 102 36)"/></g><circle cx="102" cy="36" r="3.5" fill="#eecb90"/><text x="102" y="81">React</text></g>
+    <g transform="translate(458 128)"><use href="#tile"/><path d="m89 50 5-15 8 6v14m0-14 11-9 9 8m-20 1V23m-8 12-9-10m28 7 5-12" stroke="url(#gold)" stroke-width="2" fill="none"/><g fill="#eecb90"><circle cx="89" cy="50" r="2.8"/><circle cx="94" cy="35" r="2.8"/><circle cx="102" cy="41" r="3"/><circle cx="102" cy="55" r="2.8"/><circle cx="113" cy="32" r="2.8"/><circle cx="122" cy="40" r="2.8"/><circle cx="102" cy="23" r="2.8"/><circle cx="85" cy="25" r="2.8"/><circle cx="118" cy="20" r="2.8"/></g><text x="102" y="81">MediaPipe</text></g>
+    <g transform="translate(678 128)"><use href="#tile"/><path d="m80 44 16 10 28-17-16-10-28 17v5l16 10 28-17v-5M90 36V23l12-7 10 6v12m-22-11 10 6 12-7m-12 7v13" fill="none" stroke="url(#gold)" stroke-width="2" stroke-linejoin="round"/><text x="102" y="81" font-size="21">SOLIDWORKS</text></g>
+  </g>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" role="img" aria-labelledby="title">
+  <title id="title">Harish Sai Krishnan S</title>
+  <defs>
+    <linearGradient id="metal" x1="0" x2="0" y1="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#fff1c6"/><stop offset=".46" stop-color="#dcb46f"/><stop offset=".49" stop-color="#ae7942"/><stop offset=".74" stop-color="#edd098"/><stop offset="1" stop-color="#956238"/>
+    </linearGradient>
+    <linearGradient id="frame"><stop stop-color="#543229"/><stop offset=".49" stop-color="#b78b52"/><stop offset="1" stop-color="#543229"/></linearGradient>
+    <linearGradient id="beam"><stop stop-color="#e1ab65" stop-opacity="0"/><stop offset=".5" stop-color="#e1ab65" stop-opacity=".67"/><stop offset="1" stop-color="#e1ab65" stop-opacity="0"/></linearGradient>
+    <radialGradient id="light" cx="50%" cy="54%" r="64%" gradientTransform="translate(0 .04) scale(1 .94)">
+      <stop stop-color="#4b1528"/><stop offset=".49" stop-color="#250f1a"/><stop offset="1" stop-color="#0b090c"/>
+    </radialGradient>
+    <pattern id="etched" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M0 20 20 0m-7 27L27 13m-34 0L13-7" fill="none" stroke="#c99a67" stroke-opacity=".07" stroke-width=".7"/></pattern>
+    <clipPath id="screen"><rect x="1" y="1" width="898" height="318" rx="18"/></clipPath>
+    <clipPath id="title-sweep"><text x="450" y="152" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="65" letter-spacing="4" font-weight="700">HARISH SAI</text><text x="450" y="224" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="65" letter-spacing="4" font-weight="700">KRISHNAN S</text></clipPath>
+    <style>@media (prefers-reduced-motion: reduce) { .motion { display: none; } }</style>
+  </defs>
+  <g clip-path="url(#screen)">
+    <rect width="900" height="320" fill="url(#light)"/>
+    <rect width="900" height="320" fill="url(#etched)"/>
+    <g fill="#741d3b" opacity=".19"><path d="M-90 320 178 0h136L63 320Z"/><path d="M706 320 940 24l55 50-190 246Z"/></g>
+    <g fill="none" stroke="url(#frame)">
+      <path d="M-80 259C119 90 480 12 786 47s247 168 29 252C519 405 86 387-42 286" opacity=".27"/>
+      <path d="M-8 247C197 91 496 43 742 67s291 115 46 213C542 377 199 360 51 315" opacity=".35"/>
+      <path d="M-15 231C175 113 487 6 749 18m-577 302c205 32 484 2 646-96 179-109 49-171-63-184" opacity=".2"/>
+      <path d="M41 65V41h24m770 0h24v24M41 255v24h24m770 0h24v-24" stroke="#bd955d" opacity=".72"/>
+      <path d="M41 102V77m818 0v25M41 218v25m818 0v-25" stroke="#9b6b49" opacity=".53"/>
+    </g>
+    <g fill="#deaf70"><circle cx="118" cy="206" r="2"/><circle cx="755" cy="76" r="2"/><circle cx="761" cy="267" r="1.8"/><circle cx="242" cy="287" r="1.4"/><circle cx="668" cy="53" r="1.1"/><path d="m450 50 6 6-6 6-6-6Z"/></g>
+    <path d="M372 56h63m30 0h63M378 265h144" stroke="url(#frame)"/>
+    <path d="m450 255 3 3-3 3-3-3Z" fill="#d1a267"/>
+    <g text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="65" letter-spacing="4" font-weight="700">
+      <g fill="#0b070a" opacity=".8"><text x="450" y="156">HARISH SAI</text><text x="450" y="228">KRISHNAN S</text></g>
+      <g fill="url(#metal)"><text x="450" y="152">HARISH SAI</text><text x="450" y="224">KRISHNAN S</text></g>
+    </g>
+    <g class="motion">
+      <g clip-path="url(#title-sweep)"><path d="M-440 94h190l-115 141h-190Z" fill="url(#beam)"><animateTransform attributeName="transform" type="translate" values="0 0;0 0;1320 0;1320 0" keyTimes="0;.26;.7;1" dur="8s" repeatCount="indefinite"/></path></g>
+      <circle r="2.5" fill="#fff0bd"><animateMotion path="M51 315C199 360 542 377 788 280S988 91 742 67" dur="14s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.75;.75;0" keyTimes="0;.18;.82;1" dur="14s" repeatCount="indefinite"/></circle>
+      <circle cx="118" cy="206" r="5" fill="none" stroke="#d9a266"><animate attributeName="opacity" values=".15;.7;.15" dur="5s" repeatCount="indefinite"/></circle>
+    </g>
+  </g>
+  <rect x="1" y="1" width="898" height="318" rx="18" fill="none" stroke="url(#frame)" stroke-width="2"/>
+  <rect x="10" y="10" width="880" height="300" rx="12" fill="none" stroke="#a77956" stroke-opacity=".28"/>
+</svg>
