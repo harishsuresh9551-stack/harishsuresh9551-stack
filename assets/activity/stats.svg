@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 263" role="img" aria-labelledby="title description">
   <title id="title">GitHub statistics</title>
-  <desc id="description">Public repositories: 10. Stars on public repositories: 0. Contributions: 58. Active days: 13. Activity period Dec 21, 2025 – Dec 25, 2026.</desc>
+  <desc id="description">Public repositories: 10. Stars on public repositories: 0. Contributions: 58. Active days: 13. Activity period Dec 21, 2025 – Dec 26, 2026.</desc>
   <defs>
     <linearGradient id="ground" x2="1" y2="1"><stop stop-color="#281321"/><stop offset="1" stop-color="#100a10"/></linearGradient>
     <linearGradient id="rule"><stop stop-color="#4c2837"/><stop offset=".5" stop-color="#b37f51"/><stop offset="1" stop-color="#4c2837"/></linearGradient>
@@ -36,6 +36,6 @@
       <text x="20" y="83" font-size="22" fill="#d0aa8c">Active days</text>
       <path d="m391 19 6-6 6 6-6 6Z" fill="#c39462"/>
     </g>
-    <text x="450" y="242" text-anchor="middle" font-size="20" fill="#d0aa8c">Contribution period · Dec 21, 2025 – Dec 25, 2026</text>
+    <text x="450" y="242" text-anchor="middle" font-size="20" fill="#d0aa8c">Contribution period · Dec 21, 2025 – Dec 26, 2026</text>
   </g>
 </svg>
