@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 204" role="img" aria-labelledby="title description">
   <title id="title">Contribution snake</title>
-  <desc id="description">A gold snake sweeps through the GitHub activity grid for Dec 28, 2025 – Dec 30, 2026.</desc>
+  <desc id="description">A gold snake sweeps through the GitHub activity grid for Dec 28, 2025 – Dec 31, 2026.</desc>
   <defs>
     <linearGradient id="ground" x2="1" y2="1"><stop stop-color="#281321"/><stop offset="1" stop-color="#100a10"/></linearGradient>
     <linearGradient id="rule"><stop stop-color="#4c2837"/><stop offset=".5" stop-color="#b37f51"/><stop offset="1" stop-color="#4c2837"/></linearGradient>
@@ -413,6 +413,7 @@
     <rect x="834" y="66" width="12" height="12" rx="2.7" fill="#291821"/>
     <rect x="834" y="81" width="12" height="12" rx="2.7" fill="#291821"/>
     <rect x="834" y="96" width="12" height="12" rx="2.7" fill="#291821"/>
+    <rect x="834" y="111" width="12" height="12" rx="2.7" fill="#291821"/>
     <g class="motion">
       <path d="M45 57H60V147H75V57H90V147H105V57H120V147H135V57H150V147H165V57H180V147H195V57H210V147H225V57H240V147H255V57H270V147H285V57H300V147H315V57H330V147H345V57H360V147H375V57H390V147H405V57H420V147H435V57H450V147H465V57H480V147H495V57H510V147H525V57H540V147H555V57H570V147H585V57H600V147H615V57H630V147H645V57H660V147H675V57H690V147H705V57H720V147H735V57H750V147H765V57H780V147H795V57H810V147H825V57H840V147H855" fill="none" stroke="#f2b872" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="29 5615" stroke-dashoffset="29">
         <animate attributeName="stroke-dashoffset" values="29;-5551;-5551" keyTimes="0;0.94;1" dur="35s" repeatCount="indefinite"/>
@@ -423,6 +424,6 @@
         <path d="M3-3h1m-1 6h1" stroke="#4b2030" stroke-width="1.7" stroke-linecap="round"/>
       </g>
     </g>
-    <text x="450" y="183" text-anchor="middle" font-size="20" fill="#d0aa8c">Dec 28, 2025 – Dec 30, 2026</text>
+    <text x="450" y="183" text-anchor="middle" font-size="20" fill="#d0aa8c">Dec 28, 2025 – Dec 31, 2026</text>
   </g>
 </svg>
